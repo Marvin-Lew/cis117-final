@@ -6,7 +6,7 @@ Author: Marvin Lew
 The program asks for a language and a topic, has Gemini generate 10 vocabulary
 words, gives a multiple-choice quiz on them, saves everything in an SQLite
 database, and lets the user review saved results. The window is built on the
-Window class from the starter code.
+Window class.
 """
 
 import random
@@ -26,7 +26,7 @@ DB_NAME = "vocab_quest.db"
 
 # If True, all saved results are erased every time the program starts.
 # Set to False to keep results between runs.
-RESET_ON_START = True
+RESET_ON_START = TRUE
 
 
 def ask_ai(prompt):
@@ -229,7 +229,7 @@ def get_saved_results():
 
 
 class Window():
-    """Main window for Vocabulary Quest (adapted from the starter code)."""
+    """Main window for Vocabulary Quest."""
 
     def __init__(self):
         """Build all widgets in the window and start the GUI loop."""
